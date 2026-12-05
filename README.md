@@ -84,14 +84,12 @@ All three go to the library. Everyone replays the noir.
 
 </details>
 
-<details>
-<summary>❄</summary>
 
-**24 Dec, 20:00.** Style: bedtime. Length: 2 minutes.
+<details><summary>❄</summary>
 
-> The sleigh came down so quietly that only the snow noticed. "And then?" asked the child. And then nobody asked anything for a while, so the voice finished the sentence more softly, and stopped.
-
-Forty seconds were never played. They are in the library, for the morning.
+<img src=".github/egg/xmas.svg" width="100%" alt="**24 Dec, 20:00.** Style: bedtime. Length: 2 minutes.
+> The sleigh came down so quietly that only the snow noticed. &quot;And then?&quot; asked the child. And then nobody asked anything for a while, so the voice finished the sentence more softly, and stopped.
+Forty seconds were never played. They are in the library, for the morning.">
 
 </details>
 
