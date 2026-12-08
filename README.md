@@ -69,21 +69,6 @@ Alpha. Perform and the Library work. Talk (live voice conversation) is built and
 
 See [`LICENSE`](LICENSE).
 
-<details>
-<summary>…</summary>
-
-**Topic:** a hare who missed the last train. **Length:** 2 minutes. Three styles:
-
-> **Bedtime.** Once upon a time a hare reached the station one minute late. The train waited for him, because trains in stories are kind.
->
-> **Noir.** The 23:40 left without him. In this town the timetable waits for nobody, least of all a guy with ears like that.
->
-> **Shipping forecast.** Platform four: one hare, ears up. Visibility good. Prospects of a train: nil, becoming tomorrow morning.
-
-All three go to the library. Everyone replays the noir.
-
-</details>
-
 
 <details><summary>❄</summary>
 
