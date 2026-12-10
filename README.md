@@ -71,6 +71,10 @@ See [`LICENSE`](LICENSE).
 
 <sub>Built by <a href="https://github.com/zaitsew">zaitsew</a> with a fleet of AI agents.</sub>
 
+---
+
+## Easter egg
+
 <img src=".github/egg/xmas.svg" width="100%" alt="**24 Dec, 20:00.** Style: bedtime. Length: 2 minutes.
 > The sleigh came down so quietly that only the snow noticed. &quot;And then?&quot; asked the child. And then nobody asked anything for a while, so the voice finished the sentence more softly, and stopped.
 Forty seconds were never played. They are in the library, for the morning.">
