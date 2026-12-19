@@ -65,6 +65,16 @@ Alpha. Perform and the Library work. Talk (live voice conversation) is built and
 | [`docs/APP-STORE.md`](docs/APP-STORE.md) | store listing and review notes |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | how to contribute |
 
+## Privacy
+
+No tracking and no advertising SDKs; stories (text and audio) are kept on the iPhone. Signing in sends your email address and user id to Fabrique Accounts. Asking for a story sends the topic and style through Fabrique Accounts to a text provider and then a voice provider; all of it is for app functionality and linked to your account.
+
+Details: [App/PrivacyInfo.xcprivacy](App/PrivacyInfo.xcprivacy).
+
+## Contributing and security
+
+Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). To report a vulnerability privately, see [SECURITY.md](SECURITY.md).
+
 ## Licence
 
 See [`LICENSE`](LICENSE).
