@@ -80,7 +80,7 @@ Issues and small pull requests are welcome: see [CONTRIBUTING.md](CONTRIBUTING.m
 See [`LICENSE`](LICENSE).
 
 <details>
-<summary>🎄 <b>20:00. The story that stopped forty seconds early</b></summary>
+<summary>🎄 <b>Happy Christmas</b></summary>
 
 <img src=".github/egg/xmas.svg" width="100%" alt="24 Dec, 20:00. Style: bedtime. Length: 2 minutes. The sleigh came down so quietly that only the snow noticed. &quot;And then?&quot; asked the child. And then nobody asked anything for a while, so the voice finished the sentence more softly, and stopped. Forty seconds were never played. They are in the library, for the morning.">
 
